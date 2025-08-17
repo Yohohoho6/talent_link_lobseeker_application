@@ -1,0 +1,58 @@
+// Fonts
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap');
+
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+// Custom alert notifications
+.alert {
+    border-left: 4px solid;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    
+    &-success {
+        border-left-color: var(--bs-success);
+        background-color: rgba(var(--bs-success-rgb), 0.1);
+    }
+    
+    .btn-close {
+        padding: 0.5rem;
+        background-size: 0.75rem;
+    }
+    
+    i {
+        margin-right: 0.5rem;
+    }
+}
+
+
+.form-switch {
+    .form-check-input {
+        width: 2.5em;
+        height: 1.5em;
+        cursor: pointer;
+        background-color: $gray-400;
+        border-color: $gray-400;
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e");
+        
+        &:checked {
+            background-color: $success;
+            border-color: $success;
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e");
+        }
+        
+        &:focus {
+            box-shadow: 0 0 0 0.25rem rgba($success, 0.25);
+        }
+    }
+    
+    .form-check-label {
+        margin-left: 0.5rem;
+        vertical-align: middle;
+        cursor: pointer;
+        user-select: none;
+    }
+}
