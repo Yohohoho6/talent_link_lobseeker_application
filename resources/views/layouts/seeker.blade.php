@@ -269,7 +269,7 @@
                         <li><a href="#"><i class="fas fa-chevron-right me-2"></i>About Us</a></li>
                         <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Job List</a></li>
                         <li><a href="#"><i class="fas fa-chevron-right me-2"></i>FAQs</a></li>
-                        <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Team</a></li>
+                        <li><a href="https://www.termsfeed.com/live/2b8cd538-4685-4ed2-9751-7cca6ab87659" target="_blank"><i class="fas fa-chevron-right me-2"></i>Team</a></li>
                         <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Contact Us</a></li>
                     </ul>
                 </div>

@@ -12,16 +12,16 @@
     <div class="row">
         @forelse($companies as $company)
         <div class="col-md-4 mb-4">
-            <div class="card company-card h-100">
+            <div class="card customer-card h-100">
                 <div class="card-header position-relative">
                     @if($company->background_image)
-                    <div class="company-banner" style="background-image: url('{{ asset('storage/'.$company->background_image) }}');"></div>
+                    <div class="customer-banner" style="background-image: url('{{ asset('storage/'.$company->background_image) }}');"></div>
                     @else
-                    <div class="company-banner no-banner"></div>
+                    <div class="customer-banner no-banner"></div>
                     @endif
                     
-                    <div class="company-logo-wrapper">
-                        <img src="{{ $company->logo_url }}" alt="{{ $company->name }}" class="company-logo">
+                    <div class="customer-logo-wrapper">
+                        <img src="{{ $company->logo_url }}" alt="{{ $company->name }}" class="customer-logo">
                     </div>
                 </div>
                 
