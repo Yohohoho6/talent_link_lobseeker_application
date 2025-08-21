@@ -19,6 +19,11 @@ class ContactController extends Controller
         return view('contactus.contactus', compact('companies'));
     }
 
+    public function about()
+    {
+        return view('aboutus');
+    }
+
     /**
      * Handle the contact us form submission.
      *

@@ -58,7 +58,7 @@
                     @endauth
 
                     <li class="nav-item">
-                        <a class="nav-link" {{-- href="{{ route('blog.index') }}" --}}>
+                        <a class="nav-link {{ request()->routeIs('aboutus.show') ? 'active' : ''}}" href="{{ route('aboutus.show') }}">
                             About Us
                         </a>
                     </li>

@@ -116,6 +116,7 @@ Route::get('/jobs/category/{category}', [JobController::class, 'showByCategory']
 // Public contactus routes 
 Route::get('/contact', [ContactController::class, 'show'])->name('contact.show');
 Route::post('/contact', [ContactController::class, 'send'])->name('contact.send');
+Route::get('/aboutus', [ContactController::class, 'about'])->name('aboutus.show');
 
 
 // Application routes - UPDATED VERSION
