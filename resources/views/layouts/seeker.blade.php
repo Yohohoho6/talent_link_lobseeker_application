@@ -266,20 +266,20 @@
                 <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
                     <h5 class="footer-title">Useful Links</h5>
                     <ul class="footer-links list-unstyled">
-                        <li><a href="#"><i class="fas fa-chevron-right me-2"></i>About Us</a></li>
-                        <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Job List</a></li>
-                        <li><a href="#"><i class="fas fa-chevron-right me-2"></i>FAQs</a></li>
+                        <li><a href="{{ route('aboutus.show') }}"><i class="fas fa-chevron-right me-2"></i>About Us</a></li>
+                        <li><a href="{{ route('jobs.all') }}"><i class="fas fa-chevron-right me-2"></i>Job List</a></li>
+                        <li><a href="{{ route('contact.show') }}"><i class="fas fa-chevron-right me-2"></i>FAQs</a></li>
                         <li><a href="https://www.termsfeed.com/live/2b8cd538-4685-4ed2-9751-7cca6ab87659" target="_blank"><i class="fas fa-chevron-right me-2"></i>Team</a></li>
-                        <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Contact Us</a></li>
+                        <li><a href="{{ route('contact.show')}}"><i class="fas fa-chevron-right me-2"></i>Contact Us</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
                     <h5 class="footer-title">What We Do</h5>
                     <ul class="footer-links list-unstyled">
-                        <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Recruitment</a></li>
-                        <li><a href="#"><i class="fas fa-chevron-right me-2"></i>HR Outsourcing</a></li>
-                        <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Expatriate Services</a></li>
-                        <li><a href="#"><i class="fas fa-chevron-right me-2"></i>Executive Search</a></li>
+                        <li><a href="{{ route('jobs.index')}}"><i class="fas fa-chevron-right me-2"></i>Recruitment</a></li>
+                        <li><a href="{{route('jobs.all')}}"><i class="fas fa-chevron-right me-2"></i>HR Outsourcing</a></li>
+                        <li><a href="{{route('aboutus.show')}}"><i class="fas fa-chevron-right me-2"></i>Expatriate Services</a></li>
+                        <li><a href="{{route('jobs.all')}}"><i class="fas fa-chevron-right me-2"></i>Executive Search</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-3 col-md-6">

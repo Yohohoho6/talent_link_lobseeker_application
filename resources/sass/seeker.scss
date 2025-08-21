@@ -2411,8 +2411,12 @@ body {
    About Us Page Styles
    ========================================================== */
 .about-us-hero {
-    background-color: var(--accent-color);
+    background-image: url("/images/background/aboutusbg.png");
+    background-size: cover;
+    background-position: center;
     color: var(--text-primary);
+    height: 300px;
+    border-radius: 50px 50px 0px 0px;
     text-align: center;
     padding: 6rem 1rem;
 }
@@ -2426,7 +2430,9 @@ body {
 .about-us-subtitle {
     font-size: 1.2rem;
     max-width: 600px;
+    color: var(--text-secondary);
     margin: 0 auto;
+    padding-top: 30px;
 }
 
 .about-image-grid {
@@ -2459,7 +2465,7 @@ body {
     bottom: 2rem;
     left: 50%;
     transform: translateX(-50%);
-    background-color: var(--secondary-bg);
+    background-color:  rgba(0,0,0,0.15);
     color: var(--text-primary);
     padding: 1.5rem 2rem;
     border-radius: 10px;
