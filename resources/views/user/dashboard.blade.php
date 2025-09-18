@@ -25,7 +25,7 @@
         <div class="col-md-9">
             <div class="card mb-4">
                 <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
-                    <span>Available Jobs</span>
+                    <span>Recommended Jobs For You</span>
                     <a href="{{ route('jobs.index') }}" class="btn btn-sm btn-light">View All</a>
                 </div>
                 <div class="card-body">

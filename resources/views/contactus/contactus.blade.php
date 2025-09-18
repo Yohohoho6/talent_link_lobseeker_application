@@ -71,18 +71,18 @@
                             <div class="col-md-6">
                                 <label for="email" class="form-label-custom">Email address</label>
                                 <input type="email" value="{{ auth()->user()->email }}" class="form-control-custom"
-                                    id="email" name="email" required>
+                                    id="email" name="email" required readonly>
                             </div>
                         </div>
                         <div class="row mb-3">
                             <div class="col-md-6">
                                 <label for="phone" class="form-label-custom">Phone number</label>
                                 <input type="text" value="{{ auth()->user()->phone }}" class="form-control-custom"
-                                    id="phone" name="phone" required>
+                                    id="phone" name="phone" required readonly>
                             </div>
                             <div class="col-md-6">
                                 <label for="subject" class="form-label-custom">Subject</label>
-                                <input type="text" class="form-control-custom" id="subject" name="subject" required>
+                                <input type="text" class="form-control-custom" id="subject" name="subject" required autofocus>
                             </div>
                         </div>
                         <div class="mb-3">

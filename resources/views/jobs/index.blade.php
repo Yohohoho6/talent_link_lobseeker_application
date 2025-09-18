@@ -48,7 +48,7 @@
                             <div class="input-group">
                                 <span class="input-group-text"></span>
                                 <input type="text" class="form-control" name="keyword"
-                                    placeholder="Job Title or Keyword">
+                                    placeholder="Job Title or Keyword" autofocus>
                                 <span class="input-group-text location-icon"><i class="fas fa-map-marker-alt"></i></span>
                                 <input type="text" class="form-control location-input" name="location"
                                     placeholder="All Locations">
