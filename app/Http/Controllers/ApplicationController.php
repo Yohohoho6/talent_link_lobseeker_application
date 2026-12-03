@@ -60,7 +60,7 @@ class ApplicationController extends Controller
     public function store(Request $request, JobPost $jobPost)
     {
         $validated = $request->validate([
-            'cv' => 'required|file|mimes:pdf|max:20480',
+            'cv' => 'required|file|mimes:pdf|max:10240',
             'description' => 'required|string|min:20|max:2000',
         ]);
 

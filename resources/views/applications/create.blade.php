@@ -16,7 +16,7 @@
                         <input type="hidden" name="job_post_id" value="{{ $jobPost->id }}">
                         
                         <div class="mb-3">
-                            <label for="cv" class="form-label">Upload Your CV (PDF only, max 2MB)</label>
+                            <label for="cv" class="form-label">Upload Your CV (PDF only, max 10MB)</label>
                             <input type="file" class="form-control @error('cv') is-invalid @enderror" id="cv" name="cv" accept=".pdf" required>
                             @error('cv')
                                 <div class="invalid-feedback">{{ $message }}</div>

@@ -142,7 +142,7 @@
 
             <div class="row mt-5">
                 <div class="col-12 text-center footer-copyright">
-                    <p class="mb-0">Copyright 2025 © Talent Link</p>
+                    <p class="mb-0">Copyright 2026 © Talent Link</p>
                 </div>
             </div>
         </div>
